@@ -31,7 +31,6 @@ yarn-error.*
 
 # Local env files
 .env*.local
-.env
 
 # TypeScript
 *.tsbuildinfo
@@ -44,7 +43,6 @@ ios/
 # IDE / Tools
 .claude/
 .idea/
-.vscode/settings.json
 !.vscode/extensions.json
 _typechain_tmp/
 _tc_verify/
@@ -128,3 +126,7 @@ FORMATTING.md
 *.backup
 *\ copy.*
 package.json.backup
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
