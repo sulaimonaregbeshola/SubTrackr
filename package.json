@@ -6,8 +6,8 @@
     "subtrackr": "./bin/subtrackr.js"
   },
   "scripts": {
-    "start": "expo start --dev-client",
-    "start:expo-go": "expo start",
+    "start": "node init && expo start --dev-client",
+    "start:expo-go": "node init && expo start",
     "android": "expo run:android",
     "android:device": "expo run:android --device",
     "ios": "expo run:ios",
@@ -35,8 +35,8 @@
     "mutation:backend": "npm run mutation:test:backend",
     "mutation:all": "npm run mutation:frontend && npm run mutation:backend",
     "mutation:report": "node scripts/check-mutation-score.js --summary",
-    "build": "expo export",
-    "build:android": "expo run:android --variant release",
+    "build": "node init && expo export",
+    "build:android": "node init && expo run:android --variant release",
     "contracts:test": "cd contracts && cargo test",
     "contracts:fmt": "cd contracts && cargo fmt --check",
     "contracts:clippy": "cd contracts && cargo clippy --all-targets -- -D warnings",
