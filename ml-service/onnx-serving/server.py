@@ -21,6 +21,8 @@ try:
     from fastapi.responses import JSONResponse
     import uvicorn
     from pydantic import BaseModel
+import utils.transport
+import utils.session
 except ImportError:
     FastAPI = None
     BaseModel = None
